@@ -1,2 +1,2 @@
-# swapPi Wiki
+# swapMine Wiki
 
