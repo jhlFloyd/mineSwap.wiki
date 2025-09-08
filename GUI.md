@@ -17,3 +17,5 @@ Server Select Dropdown - allows user to choose from their list of server options
 
 Open File Directory - opens the file directory, allowing user to quickly access their server's config files or swap out game server programs
 
+Enable RCON - If your server is configured for RCON usage, checking this box will open a window, allowing you to type in your server's IP, Port, and Password for remote access via mineSwap GUI
+
