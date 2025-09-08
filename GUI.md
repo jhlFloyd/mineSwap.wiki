@@ -4,8 +4,9 @@
 
 The implementation of the GUI is to allow for quick switching, providing easy shutdown, reboot, and server switching via dropdown.
 
-<img width="719" height="552" alt="prototypeGUI" src="https://github.com/user-attachments/assets/cb58c112-a4f6-4e8e-95f1-af575eae3c3f" />
 
+
+<img width="696" height="500" alt="wiki" src="https://github.com/user-attachments/assets/3e219c3e-c237-4e85-8be9-4d19f1e2df27" />
 
 
 The GUI, created via the tkinter module, is designed to provide some ease of access and unity within the program. Of course, the functions could all be reached via manual file searching and with terminal scripts, however I wanted a more convenient method for users.
