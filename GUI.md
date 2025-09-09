@@ -20,4 +20,6 @@ Open File Directory - opens the file directory, allowing user to quickly access 
 
 Refresh Files - Clicking this button refreshes the dropdown server-select menu, if any changes have been made in the file directory.
 
-Command Line - Typing 
+Command Line - Typing here allows you to directly access the minecraft server's console, from the gui
+
+Memory Slider - Lets user choose how much ram should be allocated to the server process before startup
